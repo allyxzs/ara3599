@@ -1,0 +1,10 @@
+name: ara3599
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Photography, Light & Image Hub — searchable catalog of the 99 ARA 35xx photography agents with live links (ARA 3599, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3599:
+    main: src/main.cr
